@@ -2,7 +2,7 @@
 Small platformer 2D game prototype to test different algorithms of swaping levels
 
 # Plan
--Use coib and raylib
+- Use coib and raylib
 - Add a fixed timestep loop with a scale variable to add a bullet time effect on swaping later.
 
 # Tile grid and plaeyr controller
