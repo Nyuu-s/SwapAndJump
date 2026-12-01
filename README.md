@@ -5,7 +5,7 @@ Small platformer 2D game prototype to test different algorithms of swaping level
 - Use coib and raylib
 - Add a fixed timestep loop with a scale variable to add a bullet time effect on swaping later.
 
-# Tile grid and plaeyr controller
+# Tile grid and player controller
 -Collision against a tile grid, easier to start with, could refine later
 -Coyote time, jump buffering, variable jump height, and a faster fall.
 
